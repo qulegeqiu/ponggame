@@ -23,7 +23,8 @@ float moveSpeed = 0;
 // -1 = UP, 1 = DOWN, 0 = STOP
 int direction = 0;
 
-// Adjustable settings
+// DEAD ZONE by Chatgpt
+//When flip the controller, the paddle used to slide the wrong way for a moment. The dead zone stops the paddle during the flip, so it doesn't slide anymore.
 float flipThreshold = 5.0;  // DEAD ZONE
 float shakeThreshold = 70.0;
 float minSpeed = 35.0;
